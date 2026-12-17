@@ -124,10 +124,10 @@
     },
     "lore": {
       "title": "LORE GOES CRAZY",
-      "tagline": "Your year needs a three-hour voice just to explain the prologue.",
+      "tagline": "It needs a 3 hour voice just to explain.",
       "newyear": [
-        "{name}, you did so many cool and oddly specific things this year. New experiences, unexpected quests, the whole thing.",
-        "Maybe it wasn't your dream year, but it was still a pretty solid one. A lot happened, and it all counts."
+        "{name}, you did so many cool and oddly specific things this year.",
+        "Maybe it wasn't your dream year, but it was still a pretty solid one."
       ],
       "birthday": [
         "Happy birthday, {name}! You've collected some pretty great experiences along the way.",
@@ -148,7 +148,7 @@
     },
     "npc": {
       "title": "RANDOM NPC",
-      "tagline": "Truly an achievement for the history books, {name}.",
+      "tagline": "An achievement for the history, {name}.",
       "newyear": [
         "{name}! WAKE UP! LOCK IN! Can we get at least ONE interesting side quest this year?",
         "Go do something interesting. Like, right now. Don't ask what. Just get out there and do SOMETHING!"

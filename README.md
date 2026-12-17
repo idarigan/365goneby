@@ -1,10 +1,10 @@
-# 365 Rooz Gozasht (365 Days Gone By)
+# 365 Gone By (365 Days Gone By)
 
 A personal year-in-review experience built with React. Look back on the moments, changes, achievements, and unexpected experiences that shaped your year.
 
-365 Rooz Gozasht turns a simple checklist into a personalized year-end reflection. Select the experiences you've been through, discover your yearly verdict, and create a poster worth sharing.
+365 Gone By turns a simple checklist into a personalized year-end reflection. Select the experiences you've been through, discover your yearly verdict, and create a poster worth sharing.
 
-**Live Demo:** [365 Rooz Gozasht](https://365roozgozasht.vercel.app/)
+**Live Demo:** [365 Gone By](https://365goneby.vercel.app/)
 
 ---
 
