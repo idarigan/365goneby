@@ -42,7 +42,7 @@ img {
 .app {
   position: relative;
   min-height: 100dvh;
-  padding: 0 14px;
+  padding: 0 14px 68px;
 }
 .top,
 main {
@@ -791,20 +791,17 @@ legend {
 }
 
 .site-footer {
+  width: 100%;
   direction: ltr;
-  position: relative;
+  position: absolute;
   z-index: 2;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-  gap: 4px 12px;
-  margin: 28px auto 0;
-  padding: 12px 8px;
+  padding: 12px 0;
   color: var(--paper);
   font-size: 1rem;
   text-align: center;
   opacity: 0.75;
+  left: 0;
+  bottom: 0;
 }
 
 .site-footer a {
