@@ -1,0 +1,162 @@
+{
+  "items": {
+    "social_break": "Took a break from social media",
+    "breakup": "Broke up with my partner",
+    "partner": "Found a partner",
+    "nature": "Spent a whole day in nature",
+    "new_friend": "Made a new friend",
+    "lost_friend": "Lost a friend",
+    "ditched": "Bailed on plans",
+    "dyed": "Dyed my hair",
+    "crush": "Got a crush on someone",
+    "fired": "Got fired or kicked out",
+    "new_language": "Started a new language",
+    "goal": "Reached one of my goals",
+    "drugs": "Used drugs",
+    "drunk": "Got drunk",
+    "motorbike": "Rode a motorbike",
+    "abroad": "Travelled abroad",
+    "hospital": "Ended up in hospital",
+    "pet": "Got a pet",
+    "lost_pet": "Lost a pet",
+    "snow": "Played in the snow",
+    "new_phone": "Got a new phone",
+    "moved_on": "Gave up on someone I liked",
+    "cheated": "Got cheated on",
+    "fight": "Got into a physical fight",
+    "wrote": "Wrote something, or someone wrote for me",
+    "haircut": "Changed my hairstyle",
+    "confessed": "Confessed my feelings to someone",
+    "sleepover": "Slept over at a friend's",
+    "series": "Watched more than 5 series",
+    "halloween": "Dressed up for Halloween",
+    "solo_trip": "Travelled on my own",
+    "failed_exam": "Failed an exam",
+    "rain": "Walked in the rain without an umbrella",
+    "wishlist": "Bought the clothes, shoes or bag I'd wanted for ages",
+    "old_friend": "Saw an old friend after a long time",
+    "dreaded": "The thing I didn't want finally happened",
+    "money": "Earned money",
+    "diet": "Started eating healthier",
+    "books": "Read more than 5 books",
+    "savour": "Learned to enjoy the moments more",
+    "posting": "Was active on Instagram, TikTok or YouTube",
+    "art": "Started an art or creative project",
+    "concert": "Went to a concert",
+    "friends_night": "Spent a whole night with friends",
+    "heritage": "Visited a historical or cultural place",
+    "yoga": "Did yoga or meditation",
+    "cooking": "Cooked all sorts of meals and desserts",
+    "volunteer": "Volunteered",
+    "nudes": "Sent or received nudes",
+    "instrument": "Started a new instrument",
+    "kiss": "Kissed someone",
+    "rejected": "Turned someone down",
+    "dentist": "Went to the dentist",
+    "depression": "Went through severe depression",
+    "invited": "Got invited to a birthday",
+    "bike": "Rode a bicycle",
+    "train_plane": "Took a train or a plane",
+    "skill": "Learned a new skill",
+    "ex": "Got back with my ex",
+    "gift": "Got a gift for no reason",
+    "grades": "Got really good grades",
+    "danced": "Danced with someone",
+    "tattoo": "Got a tattoo or piercing",
+    "valentine": "Got a Valentine's present",
+    "license": "Got my driving licence",
+    "heartbreaker": "Broke someone's heart",
+    "home": "Moved house",
+    "school": "Changed schools",
+    "expelled": "Almost got expelled",
+    "gym": "Went to the gym",
+    "theatre": "Went to the theatre",
+    "loss": "Lost someone I love",
+    "job": "Found a job",
+    "weight": "Lost or gained weight",
+    "planning": "Made plans and stuck with planning",
+    "selfharm": "Physically hurt myself",
+    "stalked": "Someone stalked me",
+    "plants": "Bought myself plants or flowers",
+    "confidence": "Became more confident",
+    "cafe_breakfast": "Had breakfast at a cafe",
+    "swim": "Went swimming",
+    "contest": "Entered a competition",
+    "cried": "Cried a lot",
+    "online_friend": "Met an online friend in person",
+    "gaming": "Played video games",
+    "picnic": "Went on a picnic",
+    "coaster": "Rode a roller coaster",
+    "new_food": "Tried a new food",
+    "surgery": "Had surgery",
+    "sleep": "Fixed my sleep schedule",
+    "photos": "Took lovely photos of myself",
+    "wedding": "Went to a wedding",
+    "skating": "Went skating",
+    "hobby": "Found a new hobby",
+    "habit": "Built a good habit",
+    "good_year": "I had a good year"
+  },
+  "verdicts": {
+    "cinema": {
+      "title": "ABSOLUTE CINEMA 🙌🏻",
+      "tagline": "Nah, you actually ate. I'm lowkey jealous.",
+      "newyear": [
+        "{name}, your year was straight-up legendary. Keep being THAT guy. Seriously, what a year.",
+        "This was so unbelievably {name}ish, I wanna pin it so everyone can learn how to live."
+      ],
+      "birthday": [
+        "{name}, the year you just had? No joke, absolute cinema.",
+        "Happy birthday! Make the next year just as iconic."
+      ]
+    },
+    "main": {
+      "title": "MAIN CHARACTER",
+      "tagline": "You've got main character energy. I can feel it.",
+      "newyear": [
+        "What a ride, {name}. Get ready for the next chapter. You've got another to make iconic.",
+        "Your storyline is actually going crazy. Can't wait to see what happens next year."
+      ],
+      "birthday": [
+        "Happy birthday, {name}! You were the main character of your own story. That's the whole point.",
+        "Another year of the universe revolving around {name}. As it should..."
+      ]
+    },
+    "lore": {
+      "title": "LORE GOES CRAZY",
+      "tagline": "Your year needs a three-hour voice just to explain the prologue.",
+      "newyear": [
+        "{name}, you did so many cool and oddly specific things this year. New experiences, unexpected quests, the whole thing.",
+        "Maybe it wasn't your dream year, but it was still a pretty solid one. A lot happened, and it all counts."
+      ],
+      "birthday": [
+        "Happy birthday, {name}! You've collected some pretty great experiences along the way.",
+        "Blow out those candles, {name}. The next chapter of your life is about to get even crazier."
+      ]
+    },
+    "dev": {
+      "title": "STILL IN DEVELOPMENT",
+      "tagline": "Running on the beta version... yikes.",
+      "newyear": [
+        "{name}, let's make this year count. Meet new people, actually go outside with them, try new stuff. You know the drill.",
+        "It's okay, {name}. Last year was basically the tutorial. This year, we lock in."
+      ],
+      "birthday": [
+        "Happy birthday, {name}! Yeah, you've still got a lot of things to complete, but honestly? Not a bad run.",
+        "Your next year needs some new experiences, {name}. Even the questionable ones make good lore."
+      ]
+    },
+    "npc": {
+      "title": "RANDOM NPC",
+      "tagline": "Truly an achievement for the history books, {name}.",
+      "newyear": [
+        "{name}! WAKE UP! LOCK IN! Can we get at least ONE interesting side quest this year?",
+        "Go do something interesting. Like, right now. Don't ask what. Just get out there and do SOMETHING!"
+      ],
+      "birthday": [
+        "Happy birthday, {name}. But respectfully, it's time to lock in.",
+        "{name}, your biggest plot twist was probably changing which side of the pillow you sleep on."
+      ]
+    }
+  }
+}
